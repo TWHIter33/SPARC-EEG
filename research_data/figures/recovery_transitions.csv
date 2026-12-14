@@ -1,0 +1,5 @@
+source,target,gained,lost,unchanged
+magnitude,coherent,67,6,383
+magnitude_whitened,coherent_whitened,22,1,433
+magnitude,magnitude_whitened,385,0,71
+coherent,coherent_whitened,345,0,111

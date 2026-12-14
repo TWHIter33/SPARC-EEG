@@ -1,0 +1,10 @@
+{
+  "architecture": "spectral_pair",
+  "payload_bits": 32,
+  "frame_samples": 320,
+  "start_hz": 6.0,
+  "max_strength": 0.04,
+  "accumulation": "coherent_whitened",
+  "checkpoint": "pretrained/sparc_eeg.pt",
+  "checkpoint_sha256": "cf282fefd05a8e4451128a4e23a174dc91cb9b389bdf12ec6d2924cc0bb1e36b"
+}

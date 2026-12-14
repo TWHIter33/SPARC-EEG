@@ -1,0 +1,7 @@
+seconds,receiver,batch,slots,active_channels,rate_hz,warmup,iterations,median_ms,p95_ms
+8,magnitude,1,64,32,80,50,456,1.49925,1.984
+8,coherent,1,64,32,80,50,456,1.5133999999999999,2.0135
+8,coherent_whitened,1,64,32,80,50,456,3.18975,3.99575
+32,magnitude,1,64,32,80,50,456,1.304,1.4807
+32,coherent,1,64,32,80,50,456,1.33235,1.4999500000000001
+32,coherent_whitened,1,64,32,80,50,456,2.72785,3.04925

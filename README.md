@@ -2,8 +2,6 @@
 
 **Reading watermarks from continuous EEG excerpts by coherent accumulation and spatial whitening**
 
-[Version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25181189) · [Project repository](https://github.com/TWHIter33/SPARC-EEG)
-
 SPARC-EEG embeds a repeated 32-bit identifier in multichannel EEG. Each bit selects one of two adjacent frequencies. Electrode-specific phases let the receiver combine the retained channels. The receiver averages aligned samples across two-second frames and estimates a spatial filter from the frame residuals. Decoding uses the received excerpt, its sampling rate and the original electrode positions. The excerpt can start inside a frame.
 
 [Run on continuous EEG](docs/stream.md) · [Run on four-second trials](docs/fixed.md) · [Training and EEGNet](docs/training.md) · [Research data and figure index](research_data/README.md)
@@ -83,6 +81,8 @@ The original recordings and real EEG traces are excluded. Please cite the datase
 
 ## Rights
 
-All rights reserved. The code, trained model, documentation and derived analysis data are publicly available for viewing and download. No additional permission to reuse, modify or redistribute these materials is granted. Rights under applicable law and the hosting platforms' terms remain unaffected. The source EEG recordings are governed by their providers' terms.
+All rights reserved. The code, trained model, documentation and derived analysis data are publicly available for viewing and download. No additional permission to reuse, modify or redistribute these materials is granted. Rights under applicable law and GitHub's terms remain unaffected. The source EEG recordings are governed by their providers' terms.
 
-The PhysioNet results were derived from Gerwin Schalk's [EEG Motor Movement/Imagery Dataset, version 1.0.0](https://doi.org/10.13026/C28G6P) (2009), available under the [Open Data Commons Attribution License v1.0](https://physionet.org/content/eegmmidb/view-license/1.0.0/). The BCI2a results were derived from [BCI Competition IV dataset 2a](https://www.bbci.de/competition/iv/desc_2a.pdf) by Brunner and colleagues.
+The PhysioNet results were derived from Gerwin Schalk's [EEG Motor Movement/Imagery Dataset, version 1.0.0](https://doi.org/10.13026/C28G6P) (2009), available under the [Open Data Commons Attribution License v1.0](https://physionet.org/content/eegmmidb/view-license/1.0.0/).
+
+We thank the Laboratory of Brain-Computer Interfaces at Graz University of Technology for recording and sharing [BCI Competition IV dataset 2a](https://www.bbci.de/competition/iv/desc_2a.pdf). Publications analyzing these recordings should credit the recording group and cite at least one paper listed in the dataset description, such as [Brunner et al. (2007)](https://doi.org/10.1016/j.patrec.2007.01.002). See the [competition's download conditions](https://www.bbci.de/competition/iv/#download).

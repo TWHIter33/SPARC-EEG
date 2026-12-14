@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the archived release when referring to these analysis data and the accompanying code."
+message: "Please cite this repository when referring to the SPARC-EEG analysis data and code. Include the commit used for replication."
 type: dataset
 title: "SPARC-EEG analysis data and code for reading watermarks from continuous EEG excerpts by coherent accumulation and spatial whitening"
 version: "1.0.0"
 date-released: 2026-12-14
-doi: "10.5281/zenodo.25181189"
+url: "https://github.com/TWHIter33/SPARC-EEG"
 repository-code: "https://github.com/TWHIter33/SPARC-EEG"
 authors:
   - family-names: Zhang

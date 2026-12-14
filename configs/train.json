@@ -1,0 +1,20 @@
+{
+  "run_name": "bci2a_s42",
+  "architecture": "spectral_pair",
+  "source_dataset": "bci2a",
+  "payload_bits": 32,
+  "frame_samples": 320,
+  "start_hz": 6.0,
+  "max_strength": 0.04,
+  "batch_size": 32,
+  "epochs": 15,
+  "clean_warmup_epochs": 3,
+  "learning_rate": 0.001,
+  "mse_weight": 20.0,
+  "spectral_weight": 0.02,
+  "correlation_weight": 0.05,
+  "eval_every": 1,
+  "val_max_batches": 20,
+  "seed": 42,
+  "accumulation": "magnitude"
+}

@@ -1,0 +1,298 @@
+{
+  "title": "Reading watermarks from continuous EEG excerpts by coherent accumulation and spatial whitening",
+  "sampling_rate_hz": 160,
+  "payload_bits": 32,
+  "frame_samples": 320,
+  "receiver": {
+    "method": "SPARC-EEG",
+    "mode": "coherent_whitened",
+    "loading": 0.01,
+    "loading_floor": 1e-07,
+    "parameters": 4288,
+    "checkpoint": "pretrained/sparc_eeg.pt",
+    "epoch": 3,
+    "training_seed": 42,
+    "checkpoint_sha256": "cf282fefd05a8e4451128a4e23a174dc91cb9b389bdf12ec6d2924cc0bb1e36b",
+    "additional_training_seeds": [
+      7,
+      2026
+    ]
+  },
+  "watermark_training": {
+    "dataset": "BCI2a",
+    "sessions": [
+      "T",
+      "E"
+    ],
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "train_epochs": 3112,
+    "validation_subjects": [
+      7
+    ],
+    "validation_epochs": 548,
+    "strength": 0.04,
+    "epochs_of_optimization": 15,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "lr_schedule": "cosine",
+    "gradient_norm_clip": 5,
+    "warmup_epochs": 3,
+    "selection": "Maximum mean validation bit accuracy across clean, channels_50 and combined conditions"
+  },
+  "continuous": {
+    "dataset": "PhysioNet EEGMMIDB",
+    "run": "R12",
+    "calibration_seconds": 8,
+    "channels": 64,
+    "combined_retained": 32,
+    "combined_steps": [
+      "random selection with known indices",
+      "average rereference",
+      "linear downsampling to 80 Hz"
+    ],
+    "primary": {
+      "subjects": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "windows_per_subject_per_cell": 24,
+      "seconds": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "strengths": [
+        0.02,
+        0.03,
+        0.04,
+        0.06
+      ],
+      "message_seed": "110000 + subject + 1000*draw",
+      "channel_seed": "130000 + subject + 1000*draw",
+      "window_seed": "120000 + 101*subject + 17*strength_index + 160*seconds",
+      "original_draw": 0,
+      "additional_draws": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "window_sampling": "NumPy default_rng, zero-based strength_index, 24 distinct starts without replacement. Move aligned starts forward one sample where possible. Sort in ascending order."
+    },
+    "independent": {
+      "subjects": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "seconds": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "strengths": [
+        0,
+        0.02,
+        0.04
+      ],
+      "message_seed": "325000+subject",
+      "channel_seed": "326000+subject",
+      "window_seed": "324000+subject",
+      "window_sampling": "NumPy default_rng, skip calibration plus a uniform 1 to 319 samples. Split the next 96 seconds separately at each duration."
+    }
+  },
+  "aligned": {
+    "seconds": 4,
+    "bci2a": {
+      "subjects": [
+        8,
+        9
+      ],
+      "sessions": [
+        "T",
+        "E"
+      ],
+      "epochs": 1036,
+      "channels": 22
+    },
+    "physionet": {
+      "subjects": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "runs": [
+        "R12"
+      ],
+      "epochs": 286,
+      "channels": 64
+    },
+    "matched_strength": 0.06,
+    "batch_size": 32,
+    "comparison_message_seed": "91000 + batch_index",
+    "comparison_mask_seed": "7301 + batch_index",
+    "conditions": [
+      "clean",
+      "shift_0.75s",
+      "resample_50",
+      "bandpass_4_40",
+      "noise_0.08",
+      "packet_25",
+      "channels_50",
+      "rereference",
+      "combined"
+    ],
+    "fidelity_strength": 0.04,
+    "fidelity_message_seed": "94000 + batch_index",
+    "repeated_combined": {
+      "repetitions": 10,
+      "strengths": [
+        0.04,
+        0.06
+      ],
+      "dataset_idx": {
+        "bci2a": 0,
+        "physionet": 1
+      },
+      "repetition_base": "1000000*dataset_idx + 10000*repeat (repeat 0..9)",
+      "message_seed": "4100000 + repetition_base + batch_idx, zero-based batch, one token per trial",
+      "loss_seed": "6100000 + repetition_base + trial_idx, zero-based trial",
+      "pairing": "common token and mask at both strengths within a repetition"
+    }
+  },
+  "eegnet": {
+    "bci2a": {
+      "subjects": [
+        8,
+        9
+      ],
+      "train_session": "T",
+      "test_session": "E",
+      "interval_seconds": [
+        2,
+        6
+      ],
+      "train_trials": 501,
+      "test_trials": 535
+    },
+    "physionet": {
+      "subjects": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "train_runs": [
+        "R04",
+        "R08"
+      ],
+      "test_run": "R12",
+      "train_trials": 569,
+      "test_trials": 286
+    },
+    "seeds": [
+      7,
+      42,
+      2026
+    ],
+    "epochs": 80,
+    "strengths": [
+      0.02,
+      0.04
+    ],
+    "message_seed": "95000 + subject + batch_start",
+    "batch_size": 32
+  },
+  "bootstrap": {
+    "resamples": 20000,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "unit": "participant",
+    "continuous_seed": 20261213,
+    "eegnet_seed": 9237
+  },
+  "timing": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "python": "3.10.20",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "dtype": "float32",
+    "cpu_threads": 3,
+    "included": "80 to 160 Hz interpolation and full receiver computation",
+    "excluded": "I/O, host-device transfer, watermark embedding, simulated attacks and any bit thresholding"
+  }
+}

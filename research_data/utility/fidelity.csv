@@ -1,0 +1,17 @@
+dataset,strength,stage,metric,mean,subject_std,subjects
+bci2a_test,0.04,marked,waveform_correlation,0.9992031103362901,1.915371302861829e-07,2
+bci2a_test,0.04,marked,psnr_db,45.592208797292514,0.15663289666773217,2
+bci2a_test,0.04,marked,covariance_relative_error_pct,0.377821821137741,0.010775492965657092,2
+bci2a_test,0.04,marked,delta_relative_power_mae_pp,0.10741440993679935,0.006557889702770511,2
+bci2a_test,0.04,marked,theta_relative_power_mae_pp,0.10894711954067764,0.01719568641114859,2
+bci2a_test,0.04,marked,alpha_relative_power_mae_pp,0.17755676935277953,0.0053047821601254885,2
+bci2a_test,0.04,marked,beta_relative_power_mae_pp,0.1533517217919138,0.02521845697195718,2
+bci2a_test,0.04,marked,low_gamma_relative_power_mae_pp,0.04885755650198653,0.018818446506917417,2
+physionet_test_R12,0.04,marked,waveform_correlation,0.9992022311753513,4.7418158021283136e-07,19
+physionet_test_R12,0.04,marked,psnr_db,47.214864239820365,0.7268874847653823,19
+physionet_test_R12,0.04,marked,covariance_relative_error_pct,0.36337492835612517,0.07123091641851327,19
+physionet_test_R12,0.04,marked,delta_relative_power_mae_pp,0.14074009081567204,0.016750097017591243,19
+physionet_test_R12,0.04,marked,theta_relative_power_mae_pp,0.10442936990809105,0.021204322814141537,19
+physionet_test_R12,0.04,marked,alpha_relative_power_mae_pp,0.13719340657448997,0.024597418853636425,19
+physionet_test_R12,0.04,marked,beta_relative_power_mae_pp,0.14803015693767635,0.021990741316401163,19
+physionet_test_R12,0.04,marked,low_gamma_relative_power_mae_pp,0.04901024741572109,0.012018258278300484,19
