@@ -1,0 +1,11 @@
+# Experiment versions tested with Python 3.10.20.
+# To use CUDA, install a matching PyTorch build before installing this file.
+torch==2.11.0
+numpy==1.26.4
+scipy==1.13.1
+mne==1.8.0
+threadpoolctl==3.6.0
+# Paper plots
+matplotlib==3.9.4
+pandas==2.3.3
+pillow==11.3.0
