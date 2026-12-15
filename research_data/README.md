@@ -1,6 +1,6 @@
 # SPARC-EEG analysis data
 
-These files support *Reading watermarks from continuous EEG excerpts by coherent accumulation and spatial whitening*. They contain participant assignments, sampling plans, correct-bit counts, summary statistics and the numerical inputs for the data plots. Participant numbers use the identifiers in the source datasets. No EEG traces or third-party implementations are included. The repository supplies random test messages separately in the fixed-epoch configuration and the continuous evaluation script.
+These files support *SPARC-EEG: A robust watermarking framework for continuous EEG via temporal coherent accumulation and residual spatial whitening*. They contain participant assignments, sampling plans, correct-bit counts, summary statistics and the numerical inputs for the data plots. Participant numbers use the identifiers in the source datasets. No EEG traces or third-party implementations are included. The repository supplies random test messages separately in the fixed-epoch configuration and the continuous evaluation script.
 
 ## Recalculate the main results
 

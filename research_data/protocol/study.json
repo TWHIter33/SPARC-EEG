@@ -1,5 +1,5 @@
 {
-  "title": "Reading watermarks from continuous EEG excerpts by coherent accumulation and spatial whitening",
+  "title": "SPARC-EEG: A robust watermarking framework for continuous EEG via temporal coherent accumulation and residual spatial whitening",
   "sampling_rate_hz": 160,
   "payload_bits": 32,
   "frame_samples": 320,

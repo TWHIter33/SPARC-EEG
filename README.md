@@ -1,6 +1,6 @@
 # SPARC-EEG
 
-**Reading watermarks from continuous EEG excerpts by coherent accumulation and spatial whitening**
+**SPARC-EEG: A robust watermarking framework for continuous EEG via temporal coherent accumulation and residual spatial whitening**
 
 SPARC-EEG embeds a repeated 32-bit identifier in multichannel EEG. Each bit selects one of two adjacent frequencies. Electrode-specific phases let the receiver combine the retained channels. The receiver averages aligned samples across two-second frames and estimates a spatial filter from the frame residuals. Decoding uses the received excerpt, its sampling rate and the original electrode positions. The excerpt can start inside a frame.
 
